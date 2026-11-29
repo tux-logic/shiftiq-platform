@@ -33,6 +33,7 @@ build/
 
 ### Environment & Secrets ###
 !.env.example
+!.env.template
 
 ### Others ###
 .gitattributes
